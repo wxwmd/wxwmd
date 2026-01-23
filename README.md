@@ -6,7 +6,7 @@ I am developing an inference platform using Ray Data.
 
 ---
 
-### 🏆 Core Specialities;
+### 🏆 Core Specialities
 |||
 |---|---|
 | **Distributed Inference** | Ray contributor, familiar with Ray Data. [My PR](https://github.com/ray-project/ray/commits?author=wxwmd) |
@@ -16,5 +16,5 @@ I am developing an inference platform using Ray Data.
 
 
 
-## Connect to me
-Connect on 706461857@qq.com.
+## Connect
+Connect to 706461857@qq.com.
