@@ -1,16 +1,20 @@
-## Hi there 👋
+### 👋 Hi, I’m **wxwmd**
 
-<!--
-**wxwmd/wxwmd** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I work at Alibaba, focusing on large-scale distributed inference. 
 
-Here are some ideas to get you started:
+I am developing an inference platform using Ray Data.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🏆 Core Specialities;
+|||
+|---|---|
+| **Distributed Inference** | Ray contributor, familiar with Ray Data. [My PR](https://github.com/ray-project/ray/commits?author=wxwmd) |
+| **Deep Learning** | Familiar with LLM/Graph Neural Networks. I have published a paper at [WSDM](https://dl.acm.org/doi/10.1145/3539597.3570385) |
+| **Python** | Proficient in python, pytorch |
+| **Java** | Proficient in JVM, SpringBoot |
+
+
+
+## Connect to me
+Connect on 706461857@qq.com.
